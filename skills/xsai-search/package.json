@@ -1,0 +1,12 @@
+{
+  "name": "@xingsuan/xsai-search",
+  "version": "2.0.0",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
