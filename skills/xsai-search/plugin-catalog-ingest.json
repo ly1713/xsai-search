@@ -8,24 +8,53 @@
   "source": "xingsuan",
   "source_url": "https://xsai5.xyz/desktop-plugins.html",
   "upstream_id": "ly1713/xsai-search",
-  "source_revision": "2.0.1",
-  "version": "2.0.1",
-  "compatible_tools": ["codex", "claudecode", "openclaw", "hermes"],
+  "source_revision": "2.0.2",
+  "version": "2.0.2",
+  "compatible_tools": [
+    "codex",
+    "claudecode",
+    "openclaw",
+    "hermes"
+  ],
   "install_payload": {
     "repo": "ly1713/xsai-search",
-    "ref": "v2.0.1",
+    "ref": "v2.0.2",
     "path": "skills/xsai-search",
-    "files": ["SKILL.md", "scripts/search.mjs", "agents/openai.yaml"]
+    "files": [
+      "SKILL.md",
+      "scripts/search.mjs",
+      "agents/openai.yaml"
+    ]
   },
-  "tags": ["官方", "星算官方", "插件搜索", "自然语言搜索", "CLI工具", "只读"],
+  "tags": [
+    "官方",
+    "星算官方",
+    "插件搜索",
+    "自然语言搜索",
+    "CLI工具",
+    "只读"
+  ],
   "icon_url": "https://xsai5.xyz/images/desktop/xsai-search.png",
   "facts": {
     "name": "星算插件搜索",
-    "capabilities": ["跨 skill、MCP、CLI 工具、GitHub 四类目录搜索", "检索中文翻译说明与详细介绍", "返回匹配证据与缺失词"],
-    "requirements": ["Node.js 18 或更新版本", "可访问星算主站公开目录接口"],
-    "limitations": ["只读搜索，不负责安装、授权或模型调用", "词法匹配结果不是安全评级或质量评级", "GitHub 条目仅代表项目发现，不代表星算已接入", "CLI 工具不声明宿主兼容性，带 --tool 时会被排除", "默认只返回 5 条精简候选，完整详情需加 --details"],
+    "capabilities": [
+      "跨 skill、MCP、CLI 工具、GitHub 四类目录搜索",
+      "检索中文翻译说明与详细介绍",
+      "返回匹配证据与缺失词"
+    ],
+    "requirements": [
+      "Node.js 18 或更新版本",
+      "可访问星算主站公开目录接口"
+    ],
+    "limitations": [
+      "只读搜索，不负责安装、授权或模型调用",
+      "词法匹配结果不是安全评级或质量评级",
+      "GitHub 条目仅代表项目发现，不代表星算已接入",
+      "CLI 工具不声明宿主兼容性，带 --tool 时会被排除",
+      "默认只返回 5 条精简候选，完整详情需加 --details"
+    ],
     "official_badge": "星算官方",
     "official_model": true,
-    "distribution": "通过 GitHub 仓库 ly1713/xsai-search 的固定 v2.0.1 版本安装；仅复制技能文件，不执行仓库脚本"
+    "distribution": "通过 GitHub 仓库 ly1713/xsai-search 的固定 v2.0.2 版本安装；仅复制技能文件，不执行仓库脚本"
   }
 }
