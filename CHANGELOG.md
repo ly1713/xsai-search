@@ -1,6 +1,6 @@
 # Changelog
 
-## 未发布（fix/entry-guard-and-flags）
+## 2.0.1 - 2026-12-09
 
 - 新增 `test/cli-contract.test.mjs`（6 个用例）。本技能的入口判断原本就用
   `pathToFileURL(process.argv[1]).href`，是三个技能里唯一写对的；测试把这条正确行为钉住，
